@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/sahil-0905/leetcode/tree/master/0002-add-two-numbers) |
 | [0043-multiply-strings](https://github.com/sahil-0905/leetcode/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/sahil-0905/leetcode/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/sahil-0905/leetcode/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/sahil-0905/leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/sahil-0905/leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/sahil-0905/leetcode/tree/master/1140-stone-game-ii) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/sahil-0905/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/sahil-0905/leetcode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/sahil-0905/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/sahil-0905/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sahil-0905/leetcode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/sahil-0905/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/sahil-0905/leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/sahil-0905/leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/sahil-0905/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sahil-0905/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sahil-0905/leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sahil-0905/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0409-longest-palindrome](https://github.com/sahil-0905/leetcode/tree/master/0409-longest-palindrome) |
 | [0560-subarray-sum-equals-k](https://github.com/sahil-0905/leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -395,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/sahil-0905/leetcode/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/sahil-0905/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sahil-0905/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sahil-0905/leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sahil-0905/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/sahil-0905/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [1096-brace-expansion-ii](https://github.com/sahil-0905/leetcode/tree/master/1096-brace-expansion-ii) |
@@ -409,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/sahil-0905/leetcode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/sahil-0905/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sahil-0905/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/sahil-0905/leetcode/tree/master/0268-missing-number) |
 | [0981-time-based-key-value-store](https://github.com/sahil-0905/leetcode/tree/master/0981-time-based-key-value-store) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sahil-0905/leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1631-path-with-minimum-effort](https://github.com/sahil-0905/leetcode/tree/master/1631-path-with-minimum-effort) |
@@ -452,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/sahil-0905/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sahil-0905/leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/sahil-0905/leetcode/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/sahil-0905/leetcode/tree/master/0268-missing-number) |
 | [1386-cinema-seat-allocation](https://github.com/sahil-0905/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sahil-0905/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/sahil-0905/leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
