@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/sahil-0905/leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/sahil-0905/leetcode/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/sahil-0905/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/sahil-0905/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/sahil-0905/leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sahil-0905/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/sahil-0905/leetcode/tree/master/0090-subsets-ii) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sahil-0905/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sahil-0905/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/sahil-0905/leetcode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/sahil-0905/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sahil-0905/leetcode/tree/master/0283-move-zeroes) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sahil-0905/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sahil-0905/leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/sahil-0905/leetcode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/sahil-0905/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sahil-0905/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sahil-0905/leetcode/tree/master/0268-missing-number) |
@@ -523,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sahil-0905/leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/sahil-0905/leetcode/tree/master/0075-sort-colors) |
 ## Combinatorics
 |  |
 | ------- |
@@ -557,4 +561,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/sahil-0905/leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sahil-0905/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sahil-0905/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sahil-0905/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
